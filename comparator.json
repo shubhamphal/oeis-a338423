@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OeisA338423.sin_add_sin_add_sqrt_two_mul_sin_eq_zero_iff",
+    "OeisA338423.unboundedEdgeCount_eq",
+    "OeisA338423.crossing_multiplicity_counts",
+    "OeisA338423.oeis_a338423_all",
+    "OeisA338423.oeis_a338423",
+    "OeisA338423.oeis_a338422_all",
+    "OeisA338423.oeis_a338421_euler_all"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
